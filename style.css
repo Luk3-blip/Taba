@@ -1,0 +1,222 @@
+
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f5edff;
+    color: #4b3068;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #6a3d91;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e4c5ff;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #c9a5ee,
+        #a77bd4
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #713ca0;
+}
+
+.hero h3 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #713ca0;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #4b216f;
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #713ca0;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(100, 50, 140, 0.12);
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #8c52bd;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* HOBBY CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cards .card {
+    width: 100%;
+}
+
+/* QUOTE */
+.quote {
+    font-size: 21px;
+    font-style: italic;
+    color: #8c52bd;
+}
+
+/* FOOTER */
+footer {
+    background-color: #6a3d91;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+}
+/* PROFILE PICTURE */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(80, 40, 120, 0.3);
+    margin-bottom: 20px;
+}
+.video-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.video-container video {
+    width: 700px !important;
+    height: 400px !important;
+    max-width: 90% !important;
+    object-fit: contain;
+    border-radius: 15px;
+}
